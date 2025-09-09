@@ -1,0 +1,95 @@
+#parrafo-id{
+    color: red;
+}
+
+.clase{
+    color: blue;
+}
+
+p{
+    color: black;
+}
+
+#titulo {
+   text-transform: uppercase;
+   text-shadow: 2px 2px 5px gray;
+}
+
+#amplio {
+    line-height: 2.5;
+    letter-spacing: 4px;
+}
+
+blockquote {
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.tarjeta1 {
+     width: 250px;
+      border: 2px solid lightblue;     
+      padding: 20px;                
+      margin: 30px auto;            
+      background-color: brown;   
+      border-radius: 15px;         
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+      
+}
+
+.tarjeta {
+      width: 200px;
+      border: 2px solid blue;
+      padding: 15px;
+      margin: 10px;
+      background-color: yellow;
+      border-radius: 10px;
+      box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Diferentes contenedores para probar display */
+    .contenedor-block .tarjeta {
+      display: block;   /* Se apilan en columna */
+    }
+
+    .contenedor-inline .tarjeta {
+      display: inline;  /* Se muestran en línea, pero pierden el box model */
+    }
+
+    .contenedor-inline-block .tarjeta {
+      display: inline-block; /* Se muestran en línea manteniendo su caja */
+    }
+
+    /* Botones */
+    .btn-none {
+      display: none; /* No aparece ni ocupa espacio */
+    }
+
+    .btn-hidden {
+      visibility: hidden; /* Invisible, pero mantiene su espacio */
+    }
+
+    :root {
+      --color-fondo: #f4f4f9;
+      --color-texto: #333333;
+      --color-acento: #0077cc;
+    }
+
+    .tarjeta3 {
+      width: 250px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: var(--color-fondo);
+      border: 3px solid var(--color-acento);
+      border-radius: 15px;
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    .tarjeta3 h2 {
+      color: var(--color-acento);
+      margin-bottom: 10px;
+    }
+
+    .tarjeta3 p {
+      font-size: 14px;
+    }
